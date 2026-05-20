@@ -1,0 +1,72 @@
+/* ─────────────────────────────────────────────────────────────
+   Etsy Design System — extracted from screenshot
+   Font: Graphik (Etsy's actual font) fallback to -apple-system
+   Colours: bg #f5f3f0 (warm off-white), text #222, orange #F1641E
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  --etsy-orange:   #F1641E;
+  --etsy-orange-h: #d95310;   /* hover */
+  --bg:            #f5f3f0;   /* Etsy warm off-white page bg */
+  --surface:       #ffffff;
+  --border:        #d8d4ce;
+  --text:          #222222;
+  --text-muted:    #767676;
+  --text-light:    #595959;
+  --nav-bg:        #ffffff;
+  --font:          'Graphik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root { min-height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app { min-height: 100vh; }
+
+/* Demo ribbon */
+.demoBanner {
+  background: var(--etsy-orange);
+  color: #fff;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  padding: 8px 16px;
+  letter-spacing: 0.01em;
+}
+
+/* Loading placeholders */
+.loadingHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.pulse {
+  background: #e8e5e0;
+  border-radius: 4px;
+  animation: pulse 1.4s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 64px 24px;
+}

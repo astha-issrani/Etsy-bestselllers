@@ -1,0 +1,54 @@
+/* Skeleton matching Etsy's card proportions */
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skel {
+  background: linear-gradient(
+    90deg,
+    #e8e5e0 25%,
+    #f0ede8 50%,
+    #e8e5e0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+}
+
+.lineShort { height: 11px; width: 55%; }
+.lineLong  { height: 13px; width: 90%; }
+.lineMed   { height: 12px; width: 70%; }
+.linePrice { height: 14px; width: 40%; }
+
+@media (max-width: 1100px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 840px)  { .grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 580px)  {
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px 10px; }
+  .container { padding: 20px 12px; }
+}

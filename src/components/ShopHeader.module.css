@@ -1,0 +1,149 @@
+/* ShopHeader — matches Etsy's top nav + category bar pattern */
+
+.topNav {
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-family: var(--font);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--etsy-orange);
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.shopPill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+}
+
+.shopName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Fake search bar center */
+.searchBar {
+  flex: 1;
+  max-width: 480px;
+  margin: 0 24px;
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--text);
+  border-radius: 24px;
+  overflow: hidden;
+  height: 40px;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--text);
+  padding: 0 16px;
+  background: transparent;
+}
+
+.searchBtn {
+  background: var(--etsy-orange);
+  border: none;
+  width: 44px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  flex-shrink: 0;
+}
+
+.searchIcon {
+  color: #fff;
+  font-size: 16px;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.resetBtn {
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--text-muted);
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.resetBtn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+/* ── Sub-header below navbar: page title + meta ── */
+.subHeader {
+  background: var(--bg);
+  padding: 28px 24px 0;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.pageTitle {
+  font-family: var(--font);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+  letter-spacing: -0.2px;
+}
+
+.pageMeta {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.pageMeta strong { color: var(--text); font-weight: 600; }
+
+/* ── Thin orange separator line ── */
+.separator {
+  height: 0;
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
